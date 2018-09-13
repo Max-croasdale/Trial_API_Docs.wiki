@@ -1,8 +1,9 @@
 ## Endpoints
 
 | Method | Url   | Description | Content-Type | Returns |
+
 | Get | /bifrost/beneficiaries/{partyId} | List Beneficiaries of {partyId} | Content-Type | List<Beneficiary> |
-| Get | /bifrost/beneficiaries/details/{beneficiaryId}   | Get Beneficiary with details that match {beneficiaryId} | Content-Type | List<Beneficiary> |
+| Get | /bifrost/beneficiaries/details/{beneficiaryId} | Get Beneficiary with details that match {beneficiaryId} | Content-Type | List<Beneficiary> |
 | POST | /bifrost/beneficiaries/{partyId} | Add new beneficiary to {partyId} | Content-Type | List<Beneficiary> |
 | PUT | /bifrost/beneficiaries/{beneficiaryId} | Update beneficiary that matches {beneficiaryId} | Content-Type | List<Beneficiary> |
 
